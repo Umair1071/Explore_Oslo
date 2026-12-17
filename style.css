@@ -1,19 +1,16 @@
-* {
+
+body {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f4f8fa;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f8fa;
     color: #183247;
     line-height: 1.6;
 }
 
 header, footer {
-    background: #102b3f;
+    background-color: #102b3f;
     color: white;
     padding: 20px 8%;
 }
@@ -36,7 +33,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #b9e2f2;
+    color: lightblue;
 }
 
 section {
@@ -44,11 +41,14 @@ section {
 }
 
 .hero {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
     align-items: center;
     gap: 35px;
-    background: #dcecf3;
+    background-color: #dcecf3;
+}
+
+.hero div, .hero img {
+    width: 50%;
 }
 
 .hero h1 {
@@ -57,14 +57,14 @@ section {
 }
 
 .hero img {
-    width: 100%;
     height: 350px;
     object-fit: cover;
     border-radius: 10px;
 }
+
 .button {
     display: inline-block;
-    background: #17658b;
+    background-color: #17658b;
     color: white;
     padding: 11px 20px;
     border: none;
@@ -75,7 +75,7 @@ section {
 }
 
 .button:hover {
-    background: #102b3f;
+    background-color: #102b3f;
 }
 
 .heading {
@@ -89,13 +89,13 @@ section {
 }
 
 .cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
     gap: 25px;
 }
 
 .card {
-    background: white;
+    background-color: white;
+    width: 100%;
     border-radius: 10px;
     overflow: hidden;
     padding-bottom: 20px;
@@ -118,21 +118,24 @@ section {
 }
 
 .winter {
-    background: #e6f2f7;
+    background-color: #e6f2f7;
 }
 
 .winter-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 35px;
+    display: flex;
     align-items: center;
+    gap: 35px;
 }
 
 .winter-content img {
-    width: 100%;
+    width: 50%;
     height: 300px;
     object-fit: cover;
     border-radius: 10px;
+}
+
+.winter-content div {
+    width: 50%;
 }
 
 .winter-content h3 {
@@ -145,7 +148,6 @@ section {
 }
 
 .tours {
-    grid-template-columns: repeat(2, 1fr);
     max-width: 900px;
     margin: auto;
 }
@@ -154,7 +156,7 @@ form {
     max-width: 500px;
     margin: auto;
     padding: 25px;
-    background: white;
+    background-color: white;
     border-radius: 10px;
 }
 
@@ -185,17 +187,19 @@ footer {
 
 @media (max-width: 750px) {
     nav, .hero, .winter-content {
-        grid-template-columns: 1fr;
         flex-direction: column;
-        gap: 20px;
     }
 
     nav ul {
         flex-wrap: wrap;
     }
 
-    .cards, .tours {
-        grid-template-columns: 1fr;
+    .hero div, .hero img, .winter-content img, .winter-content div {
+        width: 100%;
+    }
+
+    .cards {
+        flex-direction: column;
     }
 
     .hero h1 {

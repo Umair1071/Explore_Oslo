@@ -11,6 +11,7 @@
 <header>
     <nav>
         <h2>Explore Oslo</h2>
+
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#explore">Explore</a></li>
@@ -20,12 +21,14 @@
         </ul>
     </nav>
 </header>
+
 <section class="hero" id="home">
     <div>
         <h1>Discover Oslo.<br>Experience More.</h1>
         <p>Explore the capital of Norway and discover everything the city has to offer.</p>
         <a href="#explore" class="button">Explore Oslo</a>
     </div>
+
     <img src="Bilder/oslo.jpg" alt="Oslo in winter">
 </section>
 
@@ -36,6 +39,7 @@
     </div>
 
     <div class="cards">
+
         <div class="card">
             <img src="Bilder/opera.jpg" alt="Opera House">
             <h3>Oslo Opera House</h3>
@@ -53,6 +57,7 @@
             <h3>Holmenkollen</h3>
             <p>Experience Norwegian nature and enjoy the view over Oslo.</p>
         </div>
+
     </div>
 </section>
 
@@ -67,15 +72,8 @@
 
         <div>
             <h3>Jul i Vinterland</h3>
-            <p>
-                Visit Jul i Vinterland at Spikersuppa, right in front of
-                the Parliament. Enjoy the Christmas market, Ferris wheel,
-                food stalls and beautiful lights.
-            </p>
-            <p>
-                You can also go ice skating and experience Christmas
-                in the heart of Oslo.
-            </p>
+            <p>Visit Jul i Vinterland at Spikersuppa, right in front of the Parliament. Enjoy the Christmas market, Ferris wheel, food stalls and beautiful lights.</p>
+            <p>You can also go ice skating and experience Christmas in the heart of Oslo.</p>
         </div>
     </div>
 </section>
@@ -87,6 +85,7 @@
     </div>
 
     <div class="cards tours">
+
         <div class="card">
             <img src="Bilder/oslo.jpg" alt="City tour">
             <h3>Oslo City Walk</h3>
@@ -102,5 +101,49 @@
             <p><strong>4 hours | 1,199 kr per person</strong></p>
             <button class="button" data-package="1199">Choose tour</button>
         </div>
+
     </div>
 </section>
+
+<section id="booking" class="winter">
+    <div class="heading">
+        <h2>Book Your Tour</h2>
+        <p>Choose your package and plan your visit.</p>
+    </div>
+
+    <form id="booking-form">
+
+        <label for="name">Full name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+
+        <label for="tour">Choose a tour</label>
+        <select id="tour">
+            <option value="799">Oslo City Walk - 799 kr</option>
+            <option value="1199">Oslo Winter Escape - 1,199 kr</option>
+        </select>
+
+        <label for="people">Number of people</label>
+        <input type="number" id="people" min="1" max="20" value="1" required>
+
+        <label for="date">Choose a date</label>
+        <input type="date" id="date" required>
+
+        <h3>Total price: <span id="total-price">799 kr</span></h3>
+
+        <button type="submit" class="button">Book now</button>
+        <p id="message"></p>
+
+    </form>
+</section>
+
+<footer>
+    <h2>Explore Oslo</h2>
+    <p>Discover the capital of Norway.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
